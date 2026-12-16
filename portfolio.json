@@ -1,0 +1,35 @@
+{
+  "slug": "agentic-pdl",
+  "title": "Agentic Product Development Lifecycle",
+  "subtitle": "A program management playbook for AI-era product teams",
+  "summary": "A lifecycle for building products when AI agents do more of the work: 12 stages, five human decision gates and one traceability spine from objectives and key results to evidence. Each objective is measured by OKR-style key results with a written spec and baseline; agents get explicit autonomy levels; and the whole playbook ships as standing instructions and a Claude Code skill.",
+  "table_description": "Program management playbook: 12 stages, five human gates, OKR-based metrics and one traceability spine; ships as a Claude Code skill",
+  "tools": "Program management, SAFe, Claude Code",
+  "repo": "vipulvs91/agentic-pdl",
+  "repo_branch": "main",
+  "repo_visibility": "public",
+  "deck": "docs/portfolio-deck",
+  "thumbnail": {
+    "from": "deck",
+    "slide": 1,
+    "path": "images/agentic-pdl.jpg"
+  },
+  "image_alt": "Title slide: The agentic product development lifecycle, with a diagram of 12 stages, a build loop and five gates",
+  "primary_link": {
+    "label": "View slides",
+    "url": "projects/agentic-pdl/"
+  },
+  "secondary_links": [
+    {
+      "label": "Playbook on GitHub",
+      "url": "https://github.com/vipulvs91/agentic-pdl"
+    }
+  ],
+  "profile_url": "https://vipulvs91.github.io/projects/agentic-pdl/",
+  "match": [],
+  "evidence": [
+    "PLAYBOOK.md",
+    "standing-instructions.md"
+  ],
+  "last_published": null
+}
